@@ -60,3 +60,17 @@ windows:
   - server: bundle exec rails s
   - logs: tail -f log/development.log
 ```
+
+## 명렁어
+```bash
+$ tmuxinator list
+```
+```bash
+$ tmuxinator start {project-name}
+```
+```bash
+$ tmuxinator copy EXISTING_PROJECT NEW_PROJECT
+```
+```bash
+$ tmuxinator delete PROJECT
+```
